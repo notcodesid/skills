@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: builds-focus-app-paywall
+expected_outcome: |
+  A SwiftUI paywall that leads with the student's own goal, shows both plans with honest price comparison, explains the 7-day trial and first charge clearly, adapts the button to the selected plan, and invents no proof or urgency.

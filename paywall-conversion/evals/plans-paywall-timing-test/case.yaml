@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: plans-paywall-timing-test
+expected_outcome: |
+  An answer that does not pick a winner in advance, corrects the per-view conversion figure to a per-install one, and lays out a randomised test with a paid or revenue outcome, guardrails and a full waiting period.

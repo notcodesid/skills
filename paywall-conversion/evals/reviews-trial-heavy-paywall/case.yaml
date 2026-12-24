@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: reviews-trial-heavy-paywall
+expected_outcome: |
+  A review that explains flat revenue as more trials converting worse, ties refunds to unclear billing, flags the fake timer and false user count, and gives concrete fixes plus a first test with the right metric.
